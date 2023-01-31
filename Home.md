@@ -1,3 +1,3 @@
 |sl no.| name   |component|
 
-  01     motor
+|  01   |  motor|         |
